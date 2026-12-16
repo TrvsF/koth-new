@@ -2,14 +2,19 @@
   "Title": "KOTH",
   "Type": "game",
   "Org": "wurstsoftware",
+  "OrgTitle": null,
   "Ident": "koth",
   "Schema": 1,
   "IncludeSourceFiles": false,
   "Resources": "/fonts/*\n/UI/*\n*.png",
+  "PublishUsedAssetsOnly": false,
   "PackageReferences": [],
   "EditorReferences": [],
   "Mounts": null,
   "IsStandaloneOnly": false,
+  "AI": {
+    "EnableMcpCommunication": true
+  },
   "Metadata": {
     "MaxPlayers": 18,
     "MinPlayers": 1,

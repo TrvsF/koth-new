@@ -13,9 +13,9 @@
       "EditorReferences": null,
       "IsWhitelistDisabled": false,
       "Metadata": {
-        "SingleAssetSource": "scenes/multiplayer_test/multiplayertest.scene",
-
+        "SingleAssetSource": "scenes/multiplayer_test/multiplayertest.scene"
       }
     }
-  }
+  },
+  "guid": "c797d150-00f3-0000-0000-000000000000"
 }
