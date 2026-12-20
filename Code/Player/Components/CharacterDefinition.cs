@@ -2,9 +2,15 @@ using Sandbox;
 
 namespace KOTH;
 
-[GameResource("koth/CharacterDefinition", "chardef", "", IconBgColor = "#C45A21", Icon = "track_changes")]
+[AssetType(Name = "Character Definition", Extension = "chardef", Category = "KOTH", IconColor = "#C45A21")]
 public partial class CharacterDefinition : GameResource
 {
+	// [GameResource] used to take the icon as attribute args; [AssetType] gets it from this override instead.
+	protected override Bitmap CreateAssetTypeIcon(int width, int height)
+	{
+		return CreateSimpleAssetTypeIcon("track_changes", width, height, "#C45A21");
+	}
+
 	[Category("Character")] public string CharacterName { get; set; } = "Mark Nutt";
 	[Category("Character")] public string Description { get; set; } = "suck my nutt";
 	[Category("Character")] public Color Skin { get; set; } = Color.White;

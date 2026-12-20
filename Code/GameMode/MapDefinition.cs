@@ -1,6 +1,9 @@
 namespace KOTH;
 
-[GameResource("koth/Map Definition", "map", "A map definition")]
+/// <summary>
+/// A map definition
+/// </summary>
+[AssetType(Name = "Map Definition", Extension = "map", Category = "KOTH")]
 public partial class MapDefinition : GameResource
 {
 	[Property] public string Title { get; set; }

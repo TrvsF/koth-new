@@ -128,7 +128,7 @@ public sealed partial class PlayerPawn : Component, IDescription
 			DamageComponent.Initalize(CharacterDefinition.MaxHealth, Team);
 		}
 
-		WallHexProjector.LocalPawn = this;
+		//WallHexProjector.LocalPawn = this;
 		OnPlayerStart?.Invoke();
 	}
 

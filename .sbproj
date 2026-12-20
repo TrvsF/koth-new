@@ -6,8 +6,8 @@
   "Ident": "koth",
   "Schema": 1,
   "IncludeSourceFiles": false,
-  "Resources": "/fonts/*\n/UI/*\n*.png",
-  "PublishUsedAssetsOnly": false,
+  "Resources": "/fonts/*\n/UI/*\n*.png\nscenes/jumpmap/jump1.scene\nscenes/multiplayer_test/multiplayertest.scene\nscenes/deathmatch/deathmatch.scene\nscenes/mge/mge.scene\nscenes/jumpmap/jump2.scene\n*.los",
+  "PublishUsedAssetsOnly": true,
   "PackageReferences": [],
   "EditorReferences": [],
   "Mounts": null,
@@ -167,6 +167,14 @@
     "TickRate": 30,
     "LaunchMode": "Normal",
     "StartupScene": "scenes/menu/menu.scene",
-    "DedicatedServerStartupScene": "scenes/pl_sheff/sheff.scene"
+    "DedicatedServerStartupScene": "scenes/pl_sheff/sheff.scene",
+    "RecommendedMinPlayers": 2,
+    "RecommendedMaxPlayers": 0,
+    "Coop": true,
+    "Versus": true,
+    "WorkshopTags": [
+      "Action"
+    ],
+    "WorkshopId": 3857409456
   }
 }
