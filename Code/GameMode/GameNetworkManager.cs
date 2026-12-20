@@ -105,6 +105,12 @@ public sealed class GameNetworkManager : SingletonComponent<GameNetworkManager>,
 		{
 			foreach (var PlayerState in PlayerStates)
 			{
+				// bots don't have a connection to ping
+				if (PlayerState.IsBot)
+				{
+					continue;
+				}
+
 				PlayerState.PingString = PlayerState.Connection.Ping.FloorToInt().ToString();
 			}
 

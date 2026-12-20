@@ -20,8 +20,9 @@
 
 	bool GotLookAtInfo()
 	{
-		bool ManInfront = PlayerUtils.LookAtInfoQuery(PlayerState.Local.PlayerPawn, Scene, out LookAtInfo);
-		return ManInfront && LookAtInfo.Team == PlayerState.Local.PlayerPawn.Team && !DamageManager.Instance.IgnoreTeams;
+		// bool ManInfront = PlayerUtils.LookAtInfoQuery(PlayerState.Local.PlayerPawn, Scene, out LookAtInfo);
+		// return ManInfront && LookAtInfo.Team == PlayerState.Local.PlayerPawn.Team && !DamageManager.Instance.IgnoreTeams;
+		return false;
 	}
 
     protected override int BuildHash()

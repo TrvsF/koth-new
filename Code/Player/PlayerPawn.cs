@@ -203,6 +203,13 @@ public sealed partial class PlayerPawn : Component, IDescription
 
 	private void DoDummyMovement()
 	{
+		// bots are dummies with a brain, see PlayerPawn.Bot.cs
+		if (IsBot)
+		{
+			DoBotMovement();
+			return; // NOTE : early return
+		}
+
 		if (CharacterController.IsOnGround && IsJumper)
 		{
 			IsCrouching = true;

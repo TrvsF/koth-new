@@ -22,26 +22,26 @@
 
 @code
 {
-	public IEnumerable<PlayerVoiceComponent> VoiceList => Scene.GetAllComponents<PlayerVoiceComponent>().Where(x => x.PlayerState.IsConnected);
+	// public IEnumerable<PlayerVoiceComponent> VoiceList => Scene.GetAllComponents<PlayerVoiceComponent>().Where(x => x.PlayerState.IsConnected);
 
-	private PlayerState GetPlayer(Voice voice)
-	{
-		return voice.Components.Get<PlayerState>();
-	}
+	// private PlayerState GetPlayer(Voice voice)
+	// {
+	// 	return voice.Components.Get<PlayerState>();
+	// }
 
-	private bool CanDisplay(Voice voice)
-	{
-		return voice.LastPlayed < 0.25f;
-	}
+	// private bool CanDisplay(Voice voice)
+	// {
+	// 	return voice.LastPlayed < 0.25f;
+	// }
 
-	private string GetAmplitudeScale(Voice voice)
-	{
-		var scale = 0.5f + (voice.Amplitude * 2.365f);
-		return (1f + scale).ToString("0.#");
-	}
+	// private string GetAmplitudeScale(Voice voice)
+	// {
+	// 	var scale = 0.5f + (voice.Amplitude * 2.365f);
+	// 	return (1f + scale).ToString("0.#");
+	// }
 
-	protected override int BuildHash()
-	{
-		return HashCode.Combine(Time.Now);
-	}
+	// protected override int BuildHash()
+	// {
+	// 	return HashCode.Combine(Time.Now);
+	// }
 }

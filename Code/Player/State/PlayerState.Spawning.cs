@@ -123,7 +123,8 @@ public partial class PlayerState
 			return;
 		}
 
-		SpawnPlayerPawn(Connection, SteamName, RequestedCharacterDefinition, SpawnPoint);
+		// bots don't have a connection, so the host owns their pawns
+		SpawnPlayerPawn(IsBot ? Connection.Host : Connection, SteamName, RequestedCharacterDefinition, SpawnPoint);
 	}
 
 
@@ -165,6 +166,7 @@ public partial class PlayerState
 			CharacterDefinition = RequestedCharacterDefinition,
 			Name = Name,
 			Team = TeamIn,
+			IsDummy = IsBot, // the host drives bots like it does dummies
 		};
 
 		SpawnPlayerPawnComponent.SetPlayerPawnDefinition(PlayerPawnDefinition);

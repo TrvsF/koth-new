@@ -61,7 +61,7 @@
           "__enabled": true,
           "Flags": 0,
           "DefaultLobbyName": "awesomelobby",
-          "MaxPlayers": 16,
+          "MaxPlayers": 1,
           "NetworkMode": "Singleplayer",
           "OnComponentDestroy": null,
           "OnComponentDisabled": null,
@@ -112,7 +112,10 @@
           "__guid": "d35d41ad-e4a9-44e8-afc6-de2e0cad48b7",
           "__enabled": true,
           "Flags": 0,
-          "HitSound": "sounds/hitsound.sound",
+          "HitSound": {
+            "Id": "b324433f-9f62-4d0b-86fe-10c10efcb648",
+            "Path": "sounds/hitsound.sound"
+          },
           "IgnoreTeams": false,
           "KnockbackOnly": false,
           "OnComponentDestroy": null,
@@ -182,10 +185,12 @@
           "__guid": "988ad030-2f71-4355-b4d1-02ffff52e98a",
           "__enabled": true,
           "Flags": 0,
+          "BotSkill": 0.5,
           "DummyPrefab": {
             "_type": "gameobject",
             "prefab": "prefabs/player/player.prefab"
           },
+          "FillWithBots": true,
           "OnComponentDestroy": null,
           "OnComponentDisabled": null,
           "OnComponentEnabled": null,
@@ -327,7 +332,10 @@
     {
       "__guid": "4f91999c-2228-4a79-853a-e6e40c2448dc",
       "__version": 2,
-      "__Prefab": "prefabs/map_shared/healthpack.prefab",
+      "__Prefab": {
+        "Id": "29632cb6-cf45-4f12-bc5b-3fe3aff61d37",
+        "Path": "prefabs/map_shared/healthpack.prefab"
+      },
       "__PrefabInstancePatch": {
         "AddedObjects": [],
         "RemovedObjects": [],
@@ -353,10 +361,10 @@
       },
       "__PrefabIdToInstanceId": {
         "5cd1e48a-b9b6-4754-ae7d-ad4f3eb659a0": "4f91999c-2228-4a79-853a-e6e40c2448dc",
-        "73ca2ae5-ce2c-4104-b073-cf013116e342": "42d82600-f9fd-4391-b31f-0d3d86649257",
-        "ad5f8fd5-3eb0-408c-a40f-a9d99f2aaef4": "891dfda8-1a3a-4e1c-b72f-3f03270bfded",
         "7fda5b4f-b5eb-4037-968a-959441f2924c": "60431678-d26b-4e97-a277-8a782f88d5b7",
-        "f0f420fe-0565-4b0b-97ac-e7eea9da59a9": "645dadb5-15de-4a67-bd44-5f978862c92a"
+        "ad5f8fd5-3eb0-408c-a40f-a9d99f2aaef4": "891dfda8-1a3a-4e1c-b72f-3f03270bfded",
+        "f0f420fe-0565-4b0b-97ac-e7eea9da59a9": "645dadb5-15de-4a67-bd44-5f978862c92a",
+        "73ca2ae5-ce2c-4104-b073-cf013116e342": "42d82600-f9fd-4391-b31f-0d3d86649257"
       }
     },
     {
@@ -420,6 +428,7 @@
           "Flags": 0,
           "BackgroundColor": "0.33333,0.46275,0.52157,1",
           "ClearFlags": "All",
+          "DisableAntiAliasing": false,
           "EnablePostProcessing": true,
           "FieldOfView": 60,
           "FovAxis": "Horizontal",
@@ -1303,7 +1312,10 @@
     {
       "__guid": "2a18122f-2137-49d4-8eba-40d7b6cdca46",
       "__version": 2,
-      "__Prefab": "prefabs/map_shared/killzone.prefab",
+      "__Prefab": {
+        "Id": "802921ed-23fb-40b2-9306-a820724d7b73",
+        "Path": "prefabs/map_shared/killzone.prefab"
+      },
       "__PrefabInstancePatch": {
         "AddedObjects": [],
         "RemovedObjects": [],
@@ -3066,6 +3078,7 @@
   ],
   "SceneProperties": {
     "NetworkInterpolation": true,
+    "PhysicsMode": "Physics3D",
     "TimeScale": 1,
     "WantsSystemScene": true,
     "Metadata": {
@@ -3080,6 +3093,10 @@
       "AgentRadius": 16,
       "AgentStepSize": 18,
       "AgentMaxSlope": 40,
+      "GenerateLinks": false,
+      "AgentMaxDrop": 192,
+      "AgentMaxJumpDistance": 250,
+      "AgentMaxJumpHeight": 80,
       "ExcludedBodies": "",
       "IncludedBodies": "",
       "DeferGeneration": false,
@@ -3088,7 +3105,7 @@
     "GameObjectSystems": {
       "Sandbox.Clutter.ClutterGridSystem": {
         "Storage": {
-          "$blob": "64db792e-5935-8fbc-8cfa-050cd49fa7fd",
+          "$blob": "91eee243-c65c-8086-a4bb-6778a76b101e",
           "$refs": []
         }
       },

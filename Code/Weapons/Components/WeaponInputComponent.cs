@@ -25,7 +25,7 @@ public abstract partial class InputWeaponComponent : EquipmentComponent
 	private bool LastReload = false;
 	protected override void OnUpdate()
 	{
-		if (!Player.IsValid() || !Player.IsLocallyControlled)
+		if (!Player.IsValid() || (!Player.IsLocallyControlled && !Player.IsBot))
 		{
 			return;
 		}
@@ -187,7 +187,7 @@ public abstract partial class InputWeaponComponent : EquipmentComponent
 	TimeSince TimeSinceDeployed = 0;
 	protected override void OnFixedUpdate()
 	{
-		if (!Equipment.IsValid() || !Equipment.Owner.IsValid() || !Equipment.Owner.IsLocallyControlled)
+		if (!Equipment.IsValid() || !Equipment.Owner.IsValid() || (!Equipment.Owner.IsLocallyControlled && !Equipment.Owner.IsBot))
 		{
 			return;
 		}
@@ -207,7 +207,7 @@ public abstract partial class InputWeaponComponent : EquipmentComponent
 
 		foreach (var action in InputActions)
 		{
-			isDown = Input.Down(action);
+			isDown = Equipment.Owner.InputDown(action);
 		}
 
 		OnInputUpdate();

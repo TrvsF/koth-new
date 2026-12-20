@@ -44,7 +44,7 @@ public class ProjectileWeaponComponent : InputWeaponComponent
 			return;
 		}
 
-		if (!Equipment.Owner.IsLocallyControlled)
+		if (!Equipment.Owner.IsLocallyControlled && !Equipment.Owner.IsBot)
 		{
 			return;
 		}
@@ -159,7 +159,7 @@ public class StickyWeaponComponent : ProjectileWeaponComponent
 			return;
 		}
 
-		if (!Equipment.Owner.IsLocallyControlled)
+		if (!Equipment.Owner.IsLocallyControlled && !Equipment.Owner.IsBot)
 		{
 			return;
 		}
@@ -204,7 +204,7 @@ public class StickyWeaponComponent : ProjectileWeaponComponent
 	{
 		base.OnUpdate();
 
-		bool IsAltFire = Input.Down("attack2");
+		bool IsAltFire = Player.IsValid() && Player.InputDown("attack2");
 		if (IsAltFire && StickyTrackerComponent.IsValid())
 		{
 			StickyTrackerComponent.Detonate();

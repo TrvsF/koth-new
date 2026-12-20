@@ -100,8 +100,8 @@ public sealed class HealBeamComponent : InputWeaponComponent
 		}
 
 		bool HealInput = IsDown();
-		bool UberInput = Input.Pressed("attack2");
-		bool MeleeInput = Input.Pressed("attack3");
+		bool UberInput = PlayerPawn.InputPressed("attack2");
+		bool MeleeInput = PlayerPawn.InputPressed("attack3");
 
 		if (UberInput)
 		{
