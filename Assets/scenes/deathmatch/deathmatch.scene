@@ -61,7 +61,7 @@
           "__enabled": true,
           "Flags": 0,
           "DefaultLobbyName": "dm_i",
-          "MaxPlayers": 7,
+          "MaxPlayers": 4,
           "NetworkMode": "Multiplayer",
           "OnComponentDestroy": null,
           "OnComponentDisabled": null,
@@ -80,7 +80,10 @@
     {
       "__guid": "942f6bbc-d169-4819-9e5d-d647af549af1",
       "__version": 2,
-      "__Prefab": "prefabs/game_modes/dm.prefab",
+      "__Prefab": {
+        "Id": "9fc6575c-c079-4b15-b37b-8ea2d394fe62",
+        "Path": "prefabs/game_modes/dm.prefab"
+      },
       "__PrefabInstancePatch": {
         "AddedObjects": [],
         "RemovedObjects": [],
@@ -89,6 +92,9 @@
       },
       "__PrefabIdToInstanceId": {
         "4a694986-d77f-461d-9b70-468535ec407e": "942f6bbc-d169-4819-9e5d-d647af549af1",
+        "f4371d87-9436-49e2-bab0-f044f5ac0b61": "148f1d1d-9588-4ea2-8dd1-ac8dff41f958",
+        "74423181-f89a-4095-8ba4-2ae617d1406d": "bc9a66c6-c6df-40ae-9c69-7f6ea8970589",
+        "c259d17c-34da-4fd2-afc8-bc78e509cb9d": "c79d60e6-4f2c-4747-b355-cbf79a15ba8f",
         "5e0730e8-852d-4f7b-a902-7e5f6ad3f8fa": "44e6aa85-d6eb-483f-a5aa-27d758086279",
         "41af900e-bd46-4562-8c05-fbc217809065": "52d8f691-eab0-406e-af18-507aef6f2168",
         "2a325990-b9a2-4dfc-aa15-1dacb1bfc849": "c43dfb8d-b565-44ee-938b-8878ad36d16c",
@@ -98,17 +104,15 @@
         "1b84a5d8-6b67-46c3-9d7e-e68afaf175ea": "e8083649-b66f-41cd-9e17-61592eb1380e",
         "9c1f2fdc-7eb3-4451-bff9-4f0624b23c88": "59f56494-5931-44e8-80b8-f959a9a98b31",
         "3c2ee4b3-f4de-4f61-bb34-b3f468bb7a0a": "8cdb79a0-ccd1-4c70-aef2-b0595ee97c60",
-        "f4371d87-9436-49e2-bab0-f044f5ac0b61": "148f1d1d-9588-4ea2-8dd1-ac8dff41f958",
         "e42fff48-9fd1-448e-86c2-4d91c22566b1": "84e512b5-5a9c-4a16-a266-d01d2ce27fcb",
-        "74423181-f89a-4095-8ba4-2ae617d1406d": "bc9a66c6-c6df-40ae-9c69-7f6ea8970589",
         "914a8e3e-47fe-4e8f-a748-9d9608dd4c35": "4b199b03-3c41-426d-a547-4d1f6b7b7425",
         "4d3b59e8-4708-40e8-8b2b-5bdcde5292d8": "9b128c45-beaf-4ed3-81d0-d1e06065528a",
         "28db20c3-9ac2-496f-af6a-4e6f31d41290": "13b269c4-6721-47ec-bcf4-656bf095a60b",
-        "c259d17c-34da-4fd2-afc8-bc78e509cb9d": "c79d60e6-4f2c-4747-b355-cbf79a15ba8f",
         "045e3123-d2cb-4adb-b8ec-cfa2e73b398d": "f79a6fcf-eedc-4a05-aec3-c3c9a7d159af",
         "320eb322-ea6d-423a-910c-bfb9e86c41de": "0d292283-326a-4b08-9165-5799d08f414a",
         "9a4df7d8-e191-49ca-944b-65ad6f9227c7": "3fa1708e-888b-4f31-85b8-e48e1491a73e",
-        "e2eab5fa-f5f6-864d-9c47-3b217624064d": "39055091-3f4c-4070-836d-023e4f731e72"
+        "e2eab5fa-f5f6-864d-9c47-3b217624064d": "39055091-3f4c-4070-836d-023e4f731e72",
+        "9f324149-9d8c-48ec-b34b-fd6fe69407ea": "1d36b7db-42b0-8253-836d-873ec9598d69"
       }
     },
     {
@@ -172,6 +176,7 @@
           "Flags": 0,
           "BackgroundColor": "0.33333,0.46275,0.52157,1",
           "ClearFlags": "All",
+          "DisableAntiAliasing": false,
           "EnablePostProcessing": true,
           "FieldOfView": 60,
           "FovAxis": "Horizontal",
@@ -200,7 +205,10 @@
     {
       "__guid": "2a18122f-2137-49d4-8eba-40d7b6cdca46",
       "__version": 2,
-      "__Prefab": "prefabs/map_shared/killzone.prefab",
+      "__Prefab": {
+        "Id": "802921ed-23fb-40b2-9306-a820724d7b73",
+        "Path": "prefabs/map_shared/killzone.prefab"
+      },
       "__PrefabInstancePatch": {
         "AddedObjects": [],
         "RemovedObjects": [],
@@ -1108,7 +1116,10 @@
     {
       "__guid": "4a7de55e-1161-448f-a8ec-8ed37a8fc53e",
       "__version": 2,
-      "__Prefab": "prefabs/map_shared/healthpack.prefab",
+      "__Prefab": {
+        "Id": "29632cb6-cf45-4f12-bc5b-3fe3aff61d37",
+        "Path": "prefabs/map_shared/healthpack.prefab"
+      },
       "__PrefabInstancePatch": {
         "AddedObjects": [],
         "RemovedObjects": [],
@@ -1134,15 +1145,16 @@
       },
       "__PrefabIdToInstanceId": {
         "5cd1e48a-b9b6-4754-ae7d-ad4f3eb659a0": "4a7de55e-1161-448f-a8ec-8ed37a8fc53e",
+        "7fda5b4f-b5eb-4037-968a-959441f2924c": "ec9e25de-810c-4397-8272-db9e19dca333",
         "73ca2ae5-ce2c-4104-b073-cf013116e342": "91d82090-e1f0-4ba3-96f1-fac3a13c9def",
         "ad5f8fd5-3eb0-408c-a40f-a9d99f2aaef4": "d58e1a83-f590-4321-abf6-81a1744fd45a",
-        "7fda5b4f-b5eb-4037-968a-959441f2924c": "ec9e25de-810c-4397-8272-db9e19dca333",
         "f0f420fe-0565-4b0b-97ac-e7eea9da59a9": "70d44bf6-0a45-4af2-ba3a-d04e994922ab"
       }
     }
   ],
   "SceneProperties": {
     "NetworkInterpolation": true,
+    "PhysicsMode": "Physics3D",
     "TimeScale": 1,
     "WantsSystemScene": true,
     "Metadata": {
@@ -1157,6 +1169,10 @@
       "AgentRadius": 16,
       "AgentStepSize": 18,
       "AgentMaxSlope": 40,
+      "GenerateLinks": false,
+      "AgentMaxDrop": 192,
+      "AgentMaxJumpDistance": 250,
+      "AgentMaxJumpHeight": 80,
       "ExcludedBodies": "",
       "IncludedBodies": "",
       "DeferGeneration": false,
@@ -1165,7 +1181,7 @@
     "GameObjectSystems": {
       "Sandbox.Clutter.ClutterGridSystem": {
         "Storage": {
-          "$blob": "64db792e-5935-8fbc-8cfa-050cd49fa7fd",
+          "$blob": "91eee243-c65c-8086-a4bb-6778a76b101e",
           "$refs": []
         }
       },

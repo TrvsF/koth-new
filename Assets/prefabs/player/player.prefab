@@ -266,6 +266,7 @@
             "__guid": "68310fd2-d9db-4f87-a98a-81a7c7dca155",
             "__enabled": true,
             "Flags": 0,
+            "CTMaterial": "materials/koth/team/t-floor.vmat",
             "OnComponentDestroy": null,
             "OnComponentDisabled": null,
             "OnComponentEnabled": null,
@@ -277,7 +278,8 @@
               "component_id": "3370799f-99ac-4881-9678-016414bdb61f",
               "go": "a4f94dfd-8684-4032-89b1-b08190beab32",
               "component_type": "PlayerPawn"
-            }
+            },
+            "TMaterial": "materials/koth/team/ct-wall.vmat"
           },
           {
             "__type": "Sandbox.SkinnedModelRenderer",
@@ -285,7 +287,7 @@
             "__enabled": true,
             "Flags": 0,
             "AnimationGraph": null,
-            "BodyGroups": 341,
+            "BodyGroups": 2396161,
             "BoneMergeTarget": null,
             "CreateAttachments": false,
             "CreateBoneObjects": true,
@@ -293,7 +295,7 @@
             "MaterialGroup": "default",
             "MaterialOverride": null,
             "Materials": null,
-            "Model": "models/citizen/citizen.vmdl",
+            "Model": "models/citizen_human/human.vmdl",
             "Morphs": {},
             "OnComponentDestroy": null,
             "OnComponentDisabled": null,
@@ -365,7 +367,7 @@
               "Yaw": false,
               "Roll": false
             },
-            "Model": "models/citizen/citizen.vmdl",
+            "Model": "models/citizen_human/human.vmdl",
             "MotionEnabled": true,
             "OnComponentDestroy": null,
             "OnComponentDisabled": null,
@@ -420,32 +422,26 @@
             }
           },
           {
-            "__type": "KOTH.PlayerDresser",
-            "__guid": "7e158401-8962-462c-9ca6-33076b8b82bd",
+            "__type": "Sandbox.Dresser",
+            "__guid": "05f4bbd2-c4f0-4588-92ab-9435c8736047",
             "__enabled": true,
             "Flags": 0,
-            "ApplyHeightScale": true,
-            "Clothing": [],
-            "CTMaterial": "materials/koth/team/t-floor.vmat",
-            "LocalPlayer": {
-              "_type": "component",
-              "component_id": "3370799f-99ac-4881-9678-016414bdb61f",
-              "go": "a4f94dfd-8684-4032-89b1-b08190beab32",
-              "component_type": "PlayerPawn"
-            },
-            "ModelRenderer": {
+            "BodyTarget": {
               "_type": "component",
               "component_id": "2192125d-a0f3-4033-8a96-7b77485d8539",
               "go": "d5948881-7e0d-4ca0-8054-85c77a3cc5af",
               "component_type": "SkinnedModelRenderer"
             },
+            "Clothing": [],
             "OnComponentDestroy": null,
             "OnComponentDisabled": null,
             "OnComponentEnabled": null,
             "OnComponentFixedUpdate": null,
             "OnComponentStart": null,
             "OnComponentUpdate": null,
-            "TMaterial": "materials/koth/team/ct-wall.vmat"
+            "RemoveUnownedItems": true,
+            "Source": "OwnerConnection",
+            "WorkshopItems": []
           }
         ],
         "Children": [

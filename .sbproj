@@ -6,7 +6,7 @@
   "Ident": "koth",
   "Schema": 1,
   "IncludeSourceFiles": false,
-  "Resources": "/fonts/*\n/UI/*\n*.png\nscenes/jumpmap/jump1.scene\nscenes/multiplayer_test/multiplayertest.scene\nscenes/deathmatch/deathmatch.scene\nscenes/mge/mge.scene\nscenes/jumpmap/jump2.scene\n*.los",
+  "Resources": "/fonts/*\n/UI/*\n*.png\nscenes/jumpmap/jump1.scene\nscenes/multiplayer_test/multiplayertest.scene\nscenes/deathmatch/deathmatch.scene\nscenes/mge/mge.scene\nscenes/jumpmap/jump2.scene\n*.los\n*.chardef\n*.equip\n*.prefab",
   "PublishUsedAssetsOnly": true,
   "PackageReferences": [],
   "EditorReferences": [],

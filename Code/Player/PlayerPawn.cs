@@ -39,7 +39,7 @@ public sealed partial class PlayerPawn : Component, IDescription
 	[RequireComponent] public CharacterController CharacterController { get; private set; }
 	[RequireComponent] public HighlightOutline Outline { get; private set; }
 	[RequireComponent] public PlayerInventory Inventory { get; private set; }
-	[RequireComponent] public WallHexProjector WallHexProjector { get; set; }
+	// [RequireComponent] public WallHexProjector WallHexProjector { get; set; }
 
 	//////////////////////////////////////////////////////////////////////////////////
 
